@@ -1,4 +1,29 @@
-# GitHub Repository Bootstrap
+# SpeakingCoachForge
+
+**Status: candidate — product readiness is deferred.**
+
+SpeakingCoachForge is a proposed voice-first English-speaking practice concept offering localized conversation scenarios and personalized feedback on fluency, pronunciation, and conversational confidence. The intended audience and learning outcomes require direct validation before product behavior is implemented.
+
+This repository is a prepared engineering foundation only. It does not currently conduct speaking sessions, score pronunciation, assess fluency, or provide verified language-learning outcomes. Speech processing is intended to rely on VoxPipe where appropriate; no production speech service, learner dataset, benchmark, or validated pedagogy is connected.
+
+## Product readiness boundary
+
+Product implementation remains deferred until the project has:
+- A named accountable owner and direct evidence for distinct learners/buyers and validated practice workflows.
+- A defined learning model, proficiency framework, target accents/languages, and measurable outcomes.
+- A clear speech-processing boundary and versioned contracts with VoxPipe; no duplicate transcription/diarization engine.
+- Explicit consent and user controls for microphone access, recording, transcription, storage, external processing, retention/deletion, and export.
+- Privacy and security controls for voice recordings, transcripts, account data, minors (if in scope), and cross-tenant access.
+- Validated pronunciation/fluency evaluation with human-reviewed reference data, accent/language coverage, uncertainty, bias/error analysis, and limits on scoring.
+- Clear distinction between practice feedback and formal language certification or high-stakes assessment.
+- Permissioned evaluation fixtures, reproducible tests, learning-outcome studies, safety review, and security testing.
+- Evidence of non-overlap with shared speech, language, learning, communication, and AI-evaluation capabilities, plus an approved distribution/support/naming strategy.
+
+**Naming status:** SpeakingCoachForge is provisional and not legally or commercially cleared.
+
+Do not claim formal certification, guaranteed fluency improvement, native-like pronunciation, or objective accent ranking. No learner assessment accuracy or learning outcome is implemented or verified.
+
+---
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
